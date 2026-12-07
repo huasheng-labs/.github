@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/huasheng.png" width="96" alt="花生">
+<img src="assets/banner.zh.png" alt="花生 Huasheng" width="100%">
 
-### 花生 · 视频创作智能体
+<p></p>
 
 在 Codex、Claude Code 或终端里，一句话做出能发布的视频；<br>
 也可以开发自己的视频创作工作流，发布到花生给所有人用。
@@ -47,6 +47,12 @@ See the [install guide](https://github.com/huasheng-labs/huasheng-cli/blob/main/
 ---
 
 <div align="center">
+
+[![huasheng-cli](https://img.shields.io/github/stars/huasheng-labs/huasheng-cli?style=social)](https://github.com/huasheng-labs/huasheng-cli)
+[![huasheng-flows](https://img.shields.io/github/stars/huasheng-labs/huasheng-flows?style=social)](https://github.com/huasheng-labs/huasheng-flows)
+[![dsh-huasheng](https://img.shields.io/github/stars/huasheng-labs/dsh-huasheng?style=social)](https://github.com/huasheng-labs/dsh-huasheng)
+
+<p></p>
 
 问题和建议请在对应仓库提 issue · Questions and suggestions: open an issue in the matching repository
 

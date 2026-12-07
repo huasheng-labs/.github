@@ -19,13 +19,21 @@
 | **开发工作流**：把一类视频的做法写成程序，让别人也能用 | [**huasheng-flows**](https://github.com/huasheng-labs/huasheng-flows)：教程、SDK 规范、可运行的示例工作流和公共组件 |
 | **在 DeepSeek Harness 里做视频** | [**dsh-huasheng**](https://github.com/huasheng-labs/dsh-huasheng)：和 agent 一起定选题、写稿，规划、报价、进度和成片预览都在侧边面板里看 |
 
+**macOS / Linux**
+
 ```bash
-# macOS / Linux
 curl -fsSL https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.sh | sh
 hs auth login
 ```
 
-Windows 和 npm 的安装方式见[安装指南](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.md)。
+**Windows**，在 PowerShell 里：
+
+```powershell
+irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex
+hs auth login
+```
+
+用 npm 安装（`npm install -g @huasheng-labs/hs`）和其它方式见[安装指南](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.md)。
 
 <details>
 <summary><b>English</b></summary>
@@ -40,7 +48,21 @@ Windows 和 npm 的安装方式见[安装指南](https://github.com/huasheng-lab
 | **Build Flows**: turn how you make one kind of video into a program others can use | [**huasheng-flows**](https://github.com/huasheng-labs/huasheng-flows): tutorials, SDK specifications, runnable example Flows and shared components |
 | **Make videos in DeepSeek Harness** | [**dsh-huasheng**](https://github.com/huasheng-labs/dsh-huasheng): plan topics and scripts with the agent; review the plan, quote, progress and preview in a side panel |
 
-See the [install guide](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.en.md) for Windows and npm.
+**macOS / Linux**
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.sh | sh
+hs auth login
+```
+
+**Windows**, in PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex
+hs auth login
+```
+
+To install with npm (`npm install -g @huasheng-labs/hs`) or another way, see the [install guide](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.en.md).
 
 </details>
 

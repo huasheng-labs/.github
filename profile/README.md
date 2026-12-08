@@ -19,21 +19,37 @@
 | **开发工作流**：把一类视频的做法写成程序，让别人也能用 | [**huasheng-flows**](https://github.com/huasheng-labs/huasheng-flows)：教程、SDK 规范、可运行的示例工作流和公共组件 |
 | **在 DeepSeek Harness 里做视频** | [**dsh-huasheng**](https://github.com/huasheng-labs/dsh-huasheng)：和 agent 一起定选题、写稿，规划、报价、进度和成片预览都在侧边面板里看 |
 
-**macOS / Linux**
+### 安装
+
+**交给 AI**：在 Codex、Claude Code、Cursor 等助手里，点下面代码块右上角的复制按钮，把这段发给它：
+
+```text
+请帮我安装花生命令行 hs，并把它接入你自己。按当前系统执行：
+
+macOS / Linux：curl -fsSL https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.sh | sh
+Windows PowerShell：irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex
+Windows CMD：powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex"
+
+装好后运行 hs docs read connect --lang zh，按里面的说明把 hs 接入你所在的客户端，需要重开会话就告诉我。然后运行 hs auth login，把登录地址给我，由我在浏览器里确认。最后用 hs account 查一次我的账号和积分余额，确认能用。这一步不要创建视频，也不要花积分。
+```
+
+**自己动手**：
+
+macOS / Linux：
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.sh | sh
 hs auth login
 ```
 
-**Windows**，在 PowerShell 里：
+Windows，在 PowerShell 里：
 
 ```powershell
 irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex
 hs auth login
 ```
 
-用 npm 安装（`npm install -g @huasheng-labs/hs`）和其它方式见[安装指南](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.md)。
+用 npm 安装（`npm install -g @huasheng-labs/hs`）和其它方式见[安装指南](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.md)。装好后想让助手帮你做视频或开发工作流，每一步该怎么对它说，都写在各篇指南里。
 
 <details>
 <summary><b>English</b></summary>
@@ -48,21 +64,35 @@ hs auth login
 | **Build Flows**: turn how you make one kind of video into a program others can use | [**huasheng-flows**](https://github.com/huasheng-labs/huasheng-flows): tutorials, SDK specifications, runnable example Flows and shared components |
 | **Make videos in DeepSeek Harness** | [**dsh-huasheng**](https://github.com/huasheng-labs/dsh-huasheng): plan topics and scripts with the agent; review the plan, quote, progress and preview in a side panel |
 
-**macOS / Linux**
+**Ask your AI assistant**: in Codex, Claude Code, Cursor or another assistant, copy this block (button at its top right) and send it:
+
+```text
+Please install the Huasheng CLI (hs) and connect it to yourself. Run the command for this system:
+
+macOS / Linux: curl -fsSL https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.sh | sh
+Windows PowerShell: irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex
+Windows CMD: powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex"
+
+Then run hs docs read connect and follow it to connect hs to the client you are running in; tell me if I need to start a new session. Next run hs auth login and give me the sign-in address so I can approve it in my browser. Finally run hs account to check my account and credit balance. Do not create any video or spend credits in this step.
+```
+
+**Do it yourself**:
+
+macOS / Linux:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.sh | sh
 hs auth login
 ```
 
-**Windows**, in PowerShell:
+Windows, in PowerShell:
 
 ```powershell
 irm https://raw.githubusercontent.com/huasheng-labs/huasheng-cli/main/install.ps1 | iex
 hs auth login
 ```
 
-To install with npm (`npm install -g @huasheng-labs/hs`) or another way, see the [install guide](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.en.md).
+To install with npm (`npm install -g @huasheng-labs/hs`) or another way, see the [install guide](https://github.com/huasheng-labs/huasheng-cli/blob/main/docs/install.en.md). Each guide also gives what to say to your assistant for every step.
 
 </details>
 
